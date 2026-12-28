@@ -163,4 +163,4 @@ GitHub Actions runs the unit test suite on every push (`.github/workflows/tests.
 
 ## License
 
-Released under the [MIT License](LICENSE). © 2026 SarahUniverse
+Released under the [MIT License](LICENSE). © 2027 SarahUniverse
